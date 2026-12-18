@@ -22,3 +22,14 @@
    22  git init
    23  # 3. Save your practiced commands into a file and commit
    24  history > day1-commands.txt
+   25  git add day1-commands.txt
+   26  git commit -m "Save Linux practice commands"
+   27  # 4. Connect to GitHub and push (replace Linux-_practice_repo if needed)
+   28  git branch -M main
+   29  git remote add origin https://github.com/saikamallepakshi-ops/Linux-_practice_repo.git
+   30  git push -u origin main
+   31  # 1. Update the remote URL to the exact repo name
+   32  git remote set-url origin https://github.com/saikamallepakshi-ops/Linux_practice_repo.git
+   33  # 2. Push your commit to GitHub
+   34  git push -u origin main
+   35  history > day1-commands.txt && git add . && git commit -m "Update practice commands" && git push
