@@ -1,0 +1,10 @@
+    1  # 1. Set your GitHub identity
+    2  git config --global user.name "saikamallepakshi-ops"
+    3  # 1. Set your Git identity
+    4  git config --global user.name "saikamallepakshi-ops"
+    5  git config --global user.email "saikamal.lepakshi@gmail.com"
+    6  # 2. Create a local folder and initialize Git
+    7  mkdir -p ~/linux-practice && cd ~/linux-practice
+    8  git init
+    9  # 3. Save your practiced commands into a file and commit
+   10  history > day1-commands.txt
