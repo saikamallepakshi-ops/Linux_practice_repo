@@ -33,3 +33,11 @@
    33  # 2. Push your commit to GitHub
    34  git push -u origin main
    35  history > day1-commands.txt && git add . && git commit -m "Update practice commands" && git push
+   36  pwd
+   37  ls  -la
+   38  cd /var/log && ls
+   39  mkdir -p devops-lab/app
+   40  git commit -m "Update practice commands" && git push
+   41  git .add && git commit -m "Update practice commands" && git push
+   42  cd ~/linux-practice
+   43  history > day1-commands.txt
