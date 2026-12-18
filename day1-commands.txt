@@ -8,3 +8,17 @@
     8  git init
     9  # 3. Save your practiced commands into a file and commit
    10  history > day1-commands.txt
+   11  git add day1-commands.txt
+   12  git commit -m "Save Linux practice commands"
+   13  # 4. Connect to GitHub and push (replace Linux-_practice_repo if needed)
+   14  git branch -M main
+   15  git remote add origin https://github.com/saikamallepakshi-ops/Linux-_practice_repo.git
+   16  git push -u origin main
+   17  # 1. Set your Git identity
+   18  git config --global user.name "saikamallepakshi-ops"
+   19  git config --global user.email "saikamal.lepakshi@gmail.com"
+   20  # 2. Create a local folder and initialize Git
+   21  mkdir -p ~/linux-practice && cd ~/linux-practice
+   22  git init
+   23  # 3. Save your practiced commands into a file and commit
+   24  history > day1-commands.txt
